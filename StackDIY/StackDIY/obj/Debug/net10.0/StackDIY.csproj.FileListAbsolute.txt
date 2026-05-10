@@ -1,0 +1,15 @@
+C:\Users\Эмиль\Desktop\DataStructures\StackDIY\StackDIY\StackDIY\bin\Debug\net10.0\StackDIY.exe
+C:\Users\Эмиль\Desktop\DataStructures\StackDIY\StackDIY\StackDIY\bin\Debug\net10.0\StackDIY.deps.json
+C:\Users\Эмиль\Desktop\DataStructures\StackDIY\StackDIY\StackDIY\bin\Debug\net10.0\StackDIY.runtimeconfig.json
+C:\Users\Эмиль\Desktop\DataStructures\StackDIY\StackDIY\StackDIY\bin\Debug\net10.0\StackDIY.dll
+C:\Users\Эмиль\Desktop\DataStructures\StackDIY\StackDIY\StackDIY\bin\Debug\net10.0\StackDIY.pdb
+C:\Users\Эмиль\Desktop\DataStructures\StackDIY\StackDIY\StackDIY\obj\Debug\net10.0\StackDIY.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Эмиль\Desktop\DataStructures\StackDIY\StackDIY\StackDIY\obj\Debug\net10.0\StackDIY.AssemblyInfoInputs.cache
+C:\Users\Эмиль\Desktop\DataStructures\StackDIY\StackDIY\StackDIY\obj\Debug\net10.0\StackDIY.AssemblyInfo.cs
+C:\Users\Эмиль\Desktop\DataStructures\StackDIY\StackDIY\StackDIY\obj\Debug\net10.0\StackDIY.csproj.CoreCompileInputs.cache
+C:\Users\Эмиль\Desktop\DataStructures\StackDIY\StackDIY\StackDIY\obj\Debug\net10.0\StackDIY.sourcelink.json
+C:\Users\Эмиль\Desktop\DataStructures\StackDIY\StackDIY\StackDIY\obj\Debug\net10.0\StackDIY.dll
+C:\Users\Эмиль\Desktop\DataStructures\StackDIY\StackDIY\StackDIY\obj\Debug\net10.0\refint\StackDIY.dll
+C:\Users\Эмиль\Desktop\DataStructures\StackDIY\StackDIY\StackDIY\obj\Debug\net10.0\StackDIY.pdb
+C:\Users\Эмиль\Desktop\DataStructures\StackDIY\StackDIY\StackDIY\obj\Debug\net10.0\StackDIY.genruntimeconfig.cache
+C:\Users\Эмиль\Desktop\DataStructures\StackDIY\StackDIY\StackDIY\obj\Debug\net10.0\ref\StackDIY.dll
